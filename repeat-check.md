@@ -1,5 +1,5 @@
 # Design
-It base on RepeatCheck interface in <b href="https://github.com/Andy-Shao/Gear">Gear Projection</b>.
+It base on RepeatCheck interface in <a href="https://github.com/Andy-Shao/Gear">Gear Projection</a>.
 
 # Example
 ```java
