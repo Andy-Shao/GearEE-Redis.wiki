@@ -17,3 +17,4 @@ As others Gear family projection, it is dependent by Gear core projection
 ## Why you need it ?
 The key reason is that I want to support some functions which support for stateful distribution system. The function we support list is:
 * distribution lock
+* repeat check
